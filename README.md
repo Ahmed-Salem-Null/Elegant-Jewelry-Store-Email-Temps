@@ -1,1 +1,3 @@
-# Elegant-Jewelry-Store-Email-Temps
+# Elegant Jewelry Store Email Temps
+
+

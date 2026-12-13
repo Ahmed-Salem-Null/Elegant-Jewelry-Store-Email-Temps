@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelia — The email collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Schibsted+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="studio">
+      <header class="studio-header">
+        <a class="studio-brand" href="./index.html" aria-label="Aurelia email studio home"><span class="brand-symbol" aria-hidden="true">a<span>✧</span></span><span>aurelia<span class="brand-description">THE EMAIL STUDIO</span></span></a>
+        <div class="header-caption">Small treasures. Thoughtful connections.</div>
+        <span class="collection-tag"><span aria-hidden="true">✧</span> Made for your Etsy shop</span>
+      </header>
+      <aside class="sidebar" aria-label="Email collection">
+        <div class="sidebar-title"><h2>Your collection</h2><span>06</span></div>
+        <p class="sidebar-description">A little care in every inbox.</p>
+        <nav id="template-list" aria-label="Choose an email template"></nav>
+        <div class="sidebar-bottom">
+          <div class="maker-mark" aria-hidden="true"><svg viewBox="0 0 60 60" fill="none"><path d="m30 6 18 19-18 29L12 25 18 6h24M12 25h36M18 6l12 19L42 6M30 25v29" stroke="currentColor" stroke-width="1.2"/></svg></div>
+          <h3>Made by hand.<br>Sent from the heart.</h3>
+          <p>One considered collection,<br>from the first hello to forever.</p>
+          <div class="sidebar-footnote">AURELIA JEWELRY · DEMO BRAND</div>
+        </div>
+      </aside>
+      <main class="main">
+        <section class="collection-heading">
+          <div><div class="breadcrumb">Brand studio <span>/</span> Email templates</div><h1>A little sparkle, delivered.</h1><p>Thoughtful emails for every chapter of your customer’s story.</p></div>
+          <button class="download-button" id="download-html" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download HTML</button>
+        </section>
+        <section class="workspace" aria-label="Email preview workspace">
+          <div class="workspace-toolbar">
+            <div class="template-heading"><span class="status-dot" aria-hidden="true"></span><h2 id="template-title">Welcome</h2><span class="template-type" id="template-type">Relationship</span></div>
+            <div class="toolbar-actions">
+              <div class="device-controls" role="group" aria-label="Preview size">
+                <button id="desktop-preview" class="device-button active" type="button" aria-label="Desktop preview" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8m-4-4v4"/></svg></button>
+                <button id="mobile-preview" class="device-button" type="button" aria-label="Mobile preview" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></button>
+              </div>
+              <span class="toolbar-divider"></span><button id="copy-html" class="copy-button" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></svg><span>Copy HTML</span></button>
+            </div>
+          </div>
+          <div class="envelope-meta"><div class="sender-avatar" aria-hidden="true">a.</div><div class="sender-info"><p><strong>Aurelia Jewelry</strong><span>hello@aurelia.example</span></p><p id="email-subject">A little something beautiful starts here.</p></div><span class="meta-preview">PREVIEW</span></div>
+          <div class="preview-stage" id="preview-stage"><iframe id="email-preview" title="Welcome email preview" sandbox="allow-same-origin"></iframe></div>
+          <div class="workspace-footer"><span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 8 3 3 7-7"/></svg> Six emails. One beautiful brand.</span><span id="preview-width">Desktop · 600 px</span></div>
+        </section>
+        <p class="usage-note">A collection to make your own. Replace the demo links, customer details, offers, and SVG artwork with your shop’s content and hosted images before sending. Preview links are inactive; no emails are sent.</p>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
